@@ -1,0 +1,4 @@
+- [x] Fix getAddressCoordinate to parse Geoapify geocode response (features array, coordinates [lng, lat])
+- [x] Fix getDistanceTime to geocode origin/destination first, then call routing API with lat,lng pairs
+- [x] Fix getAutoCompleteSuggestions to parse features array instead of predictions
+- [x] Remove incorrect status checks and handle empty results by checking array length
